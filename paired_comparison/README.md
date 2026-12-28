@@ -157,4 +157,4 @@ Results are in [qwen_results.csv](qwen_results.csv).
 - `faq_U.pt`, `faq_V.pt` (copy from `../factor_models/final/mmlu-pro/{U,V}_nfobs=None_p=1.0.pt`)
 - `faq_settings.csv` (copy of `../logs/val/best_settings.csv`)
 
-**Requirements:** NumPy, Matplotlib and CPU PyTorch ≥ 2.1. FAQ dominates the runtime of `paired_evaluation.py`.
+**Requirements:** NumPy, Matplotlib and CPU PyTorch ≥ 2.1. FAQ dominates the runtime of `paired_evaluation.py`. To set up an environment, run `conda env create -f ../environment.yml` or `pip install -r ../requirements.txt`.

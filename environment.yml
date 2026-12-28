@@ -1,0 +1,10 @@
+# conda env create -f environment.yml
+# conda activate faq-eval
+name: faq-eval
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - -r requirements.txt

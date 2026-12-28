@@ -1,0 +1,11 @@
+# Python >= 3.10. Covers the authors' scripts/notebooks and paired_comparison/.
+# For a CPU-only PyTorch build, install torch first:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+numpy>=1.20
+pandas
+scipy
+scikit-learn
+matplotlib>=3.6
+tqdm
+torch>=2.1
+jupyter

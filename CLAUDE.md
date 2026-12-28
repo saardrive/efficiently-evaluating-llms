@@ -55,6 +55,7 @@ Everything we add goes in its own top-level folder. Do not edit the authors' fil
 
   Fix seeds, and say how many repetitions were run.
 - **No leakage.** History (M1) may shape sampling and priors. Target models come from M2, or are left out of M1 (see `paired_comparison/qwen_example.py`).
+- **Environment.** Use `environment.yml` (conda env `faq-eval`) or `requirements.txt`. If you add a dependency, add it to `requirements.txt`; the yml installs from that file.
 - **Large inputs are git-ignored.** `M1.csv` and `M2.csv` are over 100 MB and are unzipped locally from `data/processed/mmlu-pro.zip`. Never commit them.
 - **Language.** Write docs and code comments in English with US spelling. Match the existing compact style of `paired_evaluation.py`.
 - **Git.** Commit to our fork (`origin`). Never push to `upstream`.
