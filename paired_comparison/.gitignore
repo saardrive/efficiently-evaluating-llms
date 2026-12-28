@@ -1,0 +1,10 @@
+# Local copies of inputs that already exist in the repo (M1/M2 exceed GitHub's 100MB limit):
+# M1.csv, M2.csv  <- data/processed/mmlu-pro.zip
+# faq_U.pt, faq_V.pt  <- factor_models/final/mmlu-pro/{U,V}_nfobs=None_p=1.0.pt
+# faq_settings.csv  <- logs/val/best_settings.csv
+M1.csv
+M2.csv
+faq_U.pt
+faq_V.pt
+faq_settings.csv
+__pycache__/

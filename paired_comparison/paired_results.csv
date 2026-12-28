@@ -1,0 +1,41 @@
+pair,model_a,model_b,responses,method,repeats,true_gap_pp,bias_pp,rmse_pp,width_pp,coverage
+Fusion,huihui-ai__QwQ-32B-Coder-Fusion-7030,huihui-ai__QwQ-32B-Coder-Fusion-8020,200,Independent uniform,2000,9.998337765957446,0.1821622340425543,7.101274732716048,27.44625661645183,0.9355
+Fusion,huihui-ai__QwQ-32B-Coder-Fusion-7030,huihui-ai__QwQ-32B-Coder-Fusion-8020,200,Paired uniform,2000,9.998337765957446,0.027662234042553923,4.367503772086777,16.917703122513892,0.953
+Fusion,huihui-ai__QwQ-32B-Coder-Fusion-7030,huihui-ai__QwQ-32B-Coder-Fusion-8020,200,Paired stratified,2000,9.998337765957446,-0.09727816634545686,4.351930824968441,16.90888693256495,0.943
+Fusion,huihui-ai__QwQ-32B-Coder-Fusion-7030,huihui-ai__QwQ-32B-Coder-Fusion-8020,600,Independent uniform,2000,9.998337765957446,-0.02200443262411291,4.039572540030222,15.718053506078833,0.949
+Fusion,huihui-ai__QwQ-32B-Coder-Fusion-7030,huihui-ai__QwQ-32B-Coder-Fusion-8020,600,Paired uniform,2000,9.998337765957446,-0.04033776595744617,2.4361118433151248,9.705524714313205,0.9545
+Fusion,huihui-ai__QwQ-32B-Coder-Fusion-7030,huihui-ai__QwQ-32B-Coder-Fusion-8020,600,Paired stratified,2000,9.998337765957446,0.007632962985724265,2.53206679364655,9.77204286942361,0.945
+Fusion,huihui-ai__QwQ-32B-Coder-Fusion-7030,huihui-ai__QwQ-32B-Coder-Fusion-8020,1800,Independent uniform,2000,9.998337765957446,-0.006504432624112844,2.2668124263295986,8.839861859128753,0.9455
+Fusion,huihui-ai__QwQ-32B-Coder-Fusion-7030,huihui-ai__QwQ-32B-Coder-Fusion-8020,1800,Paired uniform,2000,9.998337765957446,-0.005115543735224032,1.429246536681082,5.470514223412052,0.9425
+Fusion,huihui-ai__QwQ-32B-Coder-Fusion-7030,huihui-ai__QwQ-32B-Coder-Fusion-8020,1800,Paired stratified,2000,9.998337765957446,0.029989801580182874,1.401247463104317,5.516203289482018,0.949
+R1 variant,deepseek-ai__DeepSeek-R1-Distill-Qwen-14B,huihui-ai__DeepSeek-R1-Distill-Qwen-14B-abliterated-v2,200,Independent uniform,2000,-27.518284574468083,-0.022715425531917306,6.371643036969123,24.766875748591545,0.9495
+R1 variant,deepseek-ai__DeepSeek-R1-Distill-Qwen-14B,huihui-ai__DeepSeek-R1-Distill-Qwen-14B-abliterated-v2,200,Paired uniform,2000,-27.518284574468083,0.10128457446808234,5.546293317615395,21.820770201488404,0.943
+R1 variant,deepseek-ai__DeepSeek-R1-Distill-Qwen-14B,huihui-ai__DeepSeek-R1-Distill-Qwen-14B-abliterated-v2,200,Paired stratified,2000,-27.518284574468083,-0.044760070327481215,5.351883980082406,21.007903284876857,0.9485
+R1 variant,deepseek-ai__DeepSeek-R1-Distill-Qwen-14B,huihui-ai__DeepSeek-R1-Distill-Qwen-14B-abliterated-v2,600,Independent uniform,2000,-27.518284574468083,-0.17271542553191715,3.7298219582761445,14.194270781951325,0.939
+R1 variant,deepseek-ai__DeepSeek-R1-Distill-Qwen-14B,huihui-ai__DeepSeek-R1-Distill-Qwen-14B-abliterated-v2,600,Paired uniform,2000,-27.518284574468083,0.0977845744680825,3.1785421913029235,12.49356973068177,0.946
+R1 variant,deepseek-ai__DeepSeek-R1-Distill-Qwen-14B,huihui-ai__DeepSeek-R1-Distill-Qwen-14B-abliterated-v2,600,Paired stratified,2000,-27.518284574468083,-0.05013298420755073,3.1631572649596387,12.047809491792881,0.94
+R1 variant,deepseek-ai__DeepSeek-R1-Distill-Qwen-14B,huihui-ai__DeepSeek-R1-Distill-Qwen-14B-abliterated-v2,1800,Independent uniform,2000,-27.518284574468083,0.021451241134749204,2.020486007923677,7.986225462419595,0.9525
+R1 variant,deepseek-ai__DeepSeek-R1-Distill-Qwen-14B,huihui-ai__DeepSeek-R1-Distill-Qwen-14B-abliterated-v2,1800,Paired uniform,2000,-27.518284574468083,0.01622901891252712,1.751672892174312,7.02835699187051,0.9585
+R1 variant,deepseek-ai__DeepSeek-R1-Distill-Qwen-14B,huihui-ai__DeepSeek-R1-Distill-Qwen-14B-abliterated-v2,1800,Paired stratified,2000,-27.518284574468083,0.009498736550712721,1.735572514412333,6.805324028395388,0.948
+DeepSeek sizes,deepseek-ai__DeepSeek-R1-Distill-Qwen-7B,deepseek-ai__DeepSeek-R1-Distill-Qwen-32B,200,Independent uniform,2000,23.653590425531913,-0.18109042553191448,6.513757555529629,25.50187143000186,0.948
+DeepSeek sizes,deepseek-ai__DeepSeek-R1-Distill-Qwen-7B,deepseek-ai__DeepSeek-R1-Distill-Qwen-32B,200,Paired uniform,2000,23.653590425531913,-0.16859042553191433,5.642623302293095,22.311320256316815,0.9515
+DeepSeek sizes,deepseek-ai__DeepSeek-R1-Distill-Qwen-7B,deepseek-ai__DeepSeek-R1-Distill-Qwen-32B,200,Paired stratified,2000,23.653590425531913,0.08391470108166792,5.458885074124317,21.57977271891643,0.9505
+DeepSeek sizes,deepseek-ai__DeepSeek-R1-Distill-Qwen-7B,deepseek-ai__DeepSeek-R1-Distill-Qwen-32B,600,Independent uniform,2000,23.653590425531913,0.07174290780141855,3.7162607760934794,14.598901456362901,0.949
+DeepSeek sizes,deepseek-ai__DeepSeek-R1-Distill-Qwen-7B,deepseek-ai__DeepSeek-R1-Distill-Qwen-32B,600,Paired uniform,2000,23.653590425531913,-0.0895904255319145,3.2347140350874035,12.782463628105232,0.949
+DeepSeek sizes,deepseek-ai__DeepSeek-R1-Distill-Qwen-7B,deepseek-ai__DeepSeek-R1-Distill-Qwen-32B,600,Paired stratified,2000,23.653590425531913,0.0004280875076776269,3.080591172590576,12.42122409717432,0.9615
+DeepSeek sizes,deepseek-ai__DeepSeek-R1-Distill-Qwen-7B,deepseek-ai__DeepSeek-R1-Distill-Qwen-32B,1800,Independent uniform,2000,23.653590425531913,-0.07547931442080348,2.0602656495361273,8.217644903027283,0.9525
+DeepSeek sizes,deepseek-ai__DeepSeek-R1-Distill-Qwen-7B,deepseek-ai__DeepSeek-R1-Distill-Qwen-32B,1800,Paired uniform,2000,23.653590425531913,-0.032034869976358994,1.856893359604634,7.192708463811893,0.948
+DeepSeek sizes,deepseek-ai__DeepSeek-R1-Distill-Qwen-7B,deepseek-ai__DeepSeek-R1-Distill-Qwen-32B,1800,Paired stratified,2000,23.653590425531913,-0.034167856656693474,1.7798534447991219,7.007422714573303,0.948
+Qwen sizes,Qwen__Qwen2.5-7B-Instruct-1M,Qwen__Qwen2.5-14B-Instruct-1M,200,Independent uniform,2000,13.44747340425532,-0.01997340425531934,6.710822802524111,26.96326505459706,0.9475
+Qwen sizes,Qwen__Qwen2.5-7B-Instruct-1M,Qwen__Qwen2.5-14B-Instruct-1M,200,Paired uniform,2000,13.44747340425532,0.08952659574468073,4.8524886410321075,19.571506411590093,0.9485
+Qwen sizes,Qwen__Qwen2.5-7B-Instruct-1M,Qwen__Qwen2.5-14B-Instruct-1M,200,Paired stratified,2000,13.44747340425532,-0.29564753863809345,4.71072818736085,18.533106528289988,0.953
+Qwen sizes,Qwen__Qwen2.5-7B-Instruct-1M,Qwen__Qwen2.5-14B-Instruct-1M,600,Independent uniform,2000,13.44747340425532,0.04352659574468057,3.8708070086056283,15.443406245054621,0.9495
+Qwen sizes,Qwen__Qwen2.5-7B-Instruct-1M,Qwen__Qwen2.5-14B-Instruct-1M,600,Paired uniform,2000,13.44747340425532,0.046359929078013895,2.8097054202495455,11.218118983437812,0.955
+Qwen sizes,Qwen__Qwen2.5-7B-Instruct-1M,Qwen__Qwen2.5-14B-Instruct-1M,600,Paired stratified,2000,13.44747340425532,0.06498398257369786,2.7247335392493346,10.66272055024927,0.9445
+Qwen sizes,Qwen__Qwen2.5-7B-Instruct-1M,Qwen__Qwen2.5-14B-Instruct-1M,1800,Independent uniform,2000,13.44747340425532,-0.056917848699763976,2.180913802026797,8.685240063446233,0.9535
+Qwen sizes,Qwen__Qwen2.5-7B-Instruct-1M,Qwen__Qwen2.5-14B-Instruct-1M,1800,Paired uniform,2000,13.44747340425532,-0.041862293144208446,1.635498558519886,6.317443346066162,0.9435
+Qwen sizes,Qwen__Qwen2.5-7B-Instruct-1M,Qwen__Qwen2.5-14B-Instruct-1M,1800,Paired stratified,2000,13.44747340425532,-0.010267064356263414,1.4952136211269382,5.986342342250254,0.955
+Fusion,huihui-ai__QwQ-32B-Coder-Fusion-7030,huihui-ai__QwQ-32B-Coder-Fusion-8020,600,Independent FAQ,128,9.998337765957446,0.21136404966261846,3.3798537136595384,13.791839,0.953125
+R1 variant,deepseek-ai__DeepSeek-R1-Distill-Qwen-14B,huihui-ai__DeepSeek-R1-Distill-Qwen-14B-abliterated-v2,600,Independent FAQ,128,-27.518284574468083,0.8437908695455854,3.2546333409643697,12.857026,0.9453125
+DeepSeek sizes,deepseek-ai__DeepSeek-R1-Distill-Qwen-7B,deepseek-ai__DeepSeek-R1-Distill-Qwen-32B,600,Independent FAQ,128,23.653590425531913,-0.027650410923710234,3.5510153321372946,13.840769,0.96875
+Qwen sizes,Qwen__Qwen2.5-7B-Instruct-1M,Qwen__Qwen2.5-14B-Instruct-1M,600,Independent FAQ,128,13.44747340425532,0.05367747854758409,3.011632950847808,11.189771,0.9453125

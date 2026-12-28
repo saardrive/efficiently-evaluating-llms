@@ -1,0 +1,54 @@
+Paired evaluation on MMLU-Pro
+
+Run python paired_evaluation.py from an environment with NumPy (>=1.20),
+Matplotlib (>=3.6) and CPU PyTorch (>=2.1). The script resolves inputs relative
+to itself. It writes paired_results.csv and paired_results.png. The CSV contains
+one row per named pair, method and total response budget. All gaps are B minus A.
+The figure gives each pair equal weight. The random seed is 29401.
+
+Inputs
+https://github.com/skbwu/efficiently-evaluating-llms
+M1.csv and M2.csv come from data/processed/mmlu-pro.zip, using the complete
+historical matrix. faq_U.pt and faq_V.pt are the authors' full-history tensors
+from factor_models/final/mmlu-pro/{U,V}_nfobs=None_p=1.0.pt. faq_settings.csv
+is logs/val/best_settings.csv. The CPU baseline follows faq_final.py. The
+implementation carries forward the diagonal of V Sigma V-transpose by the same
+rank-one update while the active-learning term is used. Query draws are with
+replacement for FAQ and without replacement for the three survey estimators.
+
+Design
+Four illustrative pairs of related model names were selected from M2. Some
+compare model sizes and others compare variants. The benchmark target is the
+fixed difference in recorded accuracy. M1 alone determines the sampling strata
+and the allocation. Test responses are used to simulate queried outcomes and
+to compute ground truth. There is no claim about unseen questions, other
+families or a representative distribution of model updates.
+
+For each question, p is the fraction of M1 models scoring 1. With H historical
+models the disagreement probability over distinct uniformly drawn models is
+2p(1-p)H/(H-1). Sort questions by this score and divide them into eight
+equal-sized strata. Within a stratum the square root of the average score
+estimates the standard deviation of the signed gap for an unordered pair
+given a random orientation. This is a historical proxy for each target pair.
+Allocate the budget in proportion to stratum size times this proxy (Neyman
+allocation, rounded by largest remainders). Every stratum receives at least
+two queries at the evaluated budgets.
+
+The stratified estimate is the population-share-weighted sum of sampled
+within-stratum gaps. Its estimated variance sums squared stratum shares times
+(1 - n_h/N_h) s_h^2/n_h. Paired uniform uses the same formula with one
+stratum. Independent uniform adds the two independently estimated mean
+variances. The hypergeometric simulation produces the exact distribution of
+the counts a sampler would observe, including ties and disagreements.
+For independent FAQ, subtract independent accuracy estimates and sum their
+estimated variances before constructing the interval. Each method uses
+estimate +/- 1.96 standard errors with no clipping. Coverage is empirical,
+not a finite-sample guarantee. Every paired item costs two responses.
+
+There are 2,000 repetitions per pair and budget for the survey estimators.
+Independent FAQ runs 128 repetitions per pair at the authors' smallest
+published budget (floor of 2.5% of 12,032). It is compared only at this budget.
+For a single pair with 95% coverage the Monte Carlo standard errors are about
+0.49 and 1.93 percentage points respectively. Inspect individual rows as well
+as the across-pair figure. The analysis conditions on the observed historical
+data and the selected pairs.

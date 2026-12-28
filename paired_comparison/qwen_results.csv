@@ -1,0 +1,7 @@
+pair,model_a,model_b,responses,method,repeats,true_gap_pp,bias_pp,rmse_pp,width_pp,coverage
+Qwen generations,Qwen__Qwen2-7B-Instruct,Qwen__Qwen2.5-7B-Instruct,200,Paired uniform,2000,4.396609042553192,-0.04010904255319137,4.566729298447033,18.20053941870544,0.956
+Qwen generations,Qwen__Qwen2-7B-Instruct,Qwen__Qwen2.5-7B-Instruct,200,Paired stratified,2000,4.396609042553192,-0.018071716419357967,4.274236434349568,17.21754661724473,0.9595
+Qwen generations,Qwen__Qwen2-7B-Instruct,Qwen__Qwen2.5-7B-Instruct,600,Paired uniform,2000,4.396609042553192,0.01005762411347529,2.6386551794053745,10.445554495027132,0.9515
+Qwen generations,Qwen__Qwen2-7B-Instruct,Qwen__Qwen2.5-7B-Instruct,600,Paired stratified,2000,4.396609042553192,-0.06886092467036412,2.528742083170963,9.904653505476215,0.95
+Qwen generations,Qwen__Qwen2-7B-Instruct,Qwen__Qwen2.5-7B-Instruct,1800,Paired uniform,2000,4.396609042553192,-0.04277570921985807,1.5161300247801976,5.880840756281979,0.9485
+Qwen generations,Qwen__Qwen2-7B-Instruct,Qwen__Qwen2.5-7B-Instruct,1800,Paired stratified,2000,4.396609042553192,-0.05461025103153362,1.4394593667785245,5.556779844924451,0.945
